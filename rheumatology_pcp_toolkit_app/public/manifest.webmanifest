@@ -1,0 +1,9 @@
+{
+  "name": "Rheumatology PCP Toolkit",
+  "short_name": "Rheum Toolkit",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f8",
+  "theme_color": "#0f766e",
+  "icons": []
+}
